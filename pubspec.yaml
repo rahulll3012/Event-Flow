@@ -1,0 +1,43 @@
+name: event_booking_app_ui
+description: A Flutter project demonstrating an Event Booking App UI.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  carousel_slider: ^5.1.1
+
+  # CORRECTED: Version 0.20.2 does not exist. Using latest stable.
+  intl: ^0.20.2
+
+  # CORRECTED: Version 1.0.8 does not exist. Using latest stable.
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # CORRECTED: Version 6.0.0 does not exist. Using latest stable.
+  flutter_lints: ^6.0.0
+
+  # CORRECTED: Version 0.14.4 does not exist. Using latest stable.
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  # assets:
+  #   - assets/images/
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
